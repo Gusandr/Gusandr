@@ -44,7 +44,6 @@
 
 ## 📫 Связаться со мной
 
-- **Email**: [chailoshkarev@mail.ru](mailto:chailoshkarev@mail.ru)
 - **Discord**: [@ebli](https://discord.com/users/ebli) 🎮
   
 ---
